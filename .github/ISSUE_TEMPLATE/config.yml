@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Website
+    url: https://lrpsec.com/brutalist-apps/
+    about: The Brutalist Apps website, including the FAQ once it is published.
+  - name: Email support
+    url: mailto:business@lrpsec.com
+    about: Questions, support, and anything that should not go in a public issue.
+  - name: Report a vulnerability
+    url: https://github.com/lrpsec/brutalist-apps/blob/main/SECURITY.md
+    about: Please email business@lrpsec.com instead of opening a public issue.
