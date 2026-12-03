@@ -1,4 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" fill="none" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="square" stroke-linejoin="miter" stroke-miterlimit="2">
   <path d="M9.5 13 24 16.2v21.3L9.5 34.2Z"/>
-    <path d="M38.5 13 24 16.2v21.3l14.5-3.3Z"/>
+  <path d="M38.5 13 24 16.2v21.3l14.5-3.3Z"/>
+  <line x1="13" y1="19.29" x2="20.5" y2="20.96" stroke-linecap="butt"/>
+  <line x1="13" y1="24.38" x2="20.5" y2="26.07" stroke-linecap="butt"/>
+  <line x1="13" y1="29.48" x2="20.5" y2="31.17" stroke-linecap="butt"/>
+  <line x1="27.5" y1="20.96" x2="35" y2="19.29" stroke-linecap="butt"/>
+  <line x1="27.5" y1="26.07" x2="35" y2="24.38" stroke-linecap="butt"/>
+  <line x1="27.5" y1="31.17" x2="35" y2="29.48" stroke-linecap="butt"/>
 </svg>
