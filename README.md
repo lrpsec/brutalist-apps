@@ -1,13 +1,13 @@
 # Brutalist Apps
 
 <p align="center">
-  <img src="assets/banner-1280x640-light.png#gh-light-mode-only" alt="Brutalist Apps — a suite of minimal apps for Windows and Android">
-  <img src="assets/banner-1280x640-dark.png#gh-dark-mode-only" alt="Brutalist Apps — a suite of minimal apps for Windows and Android">
+  <img src="assets/banner-1280x640-light.png#gh-light-mode-only" alt="Brutalist Apps — a suite of minimal apps for desktop and mobile">
+  <img src="assets/banner-1280x640-dark.png#gh-dark-mode-only" alt="Brutalist Apps — a suite of minimal apps for desktop and mobile">
 </p>
 
-A suite of minimal apps for Windows and Android.
+A suite of minimal apps for desktop and mobile.
 
-Brutalist Apps by lrpsec is a suite of minimal, slim apps for Windows and Android. They are free and open source under the MIT license, with no ads, no tracking and no network use. Everything runs offline. The apps launch in English and Spanish, with more languages coming, and each one has a light and dark theme plus a full-screen settings screen.
+Brutalist Apps by lrpsec is a suite of minimal, slim apps for desktop and mobile. They are free and open source under the MIT license, with no ads, no tracking and no network use. Everything runs offline. The apps launch in English and Spanish, with more languages coming, and each one has a light and dark theme plus a full-screen settings screen.
 
 This repository is the public home for the suite: downloads, checksums, VirusTotal links, documentation and (when you decide to publish it) source. **Version 1.0 is not released yet.** Download links, hashes and scan results below are placeholders and will be filled in at release. App screenshots are also still placeholders.
 
@@ -16,8 +16,26 @@ This repository is the public home for the suite: downloads, checksums, VirusTot
 ## Apps
 
 <table>
-  <tr><td align="center" width="12.5%"><img src="assets/icons/black/books.svg#gh-light-mode-only" width="48" height="48" alt="Books"><img src="assets/icons/white/books.svg#gh-dark-mode-only" width="48" height="48" alt="Books"><br>Books</td><td align="center" width="12.5%"><img src="assets/icons/black/calculator.svg#gh-light-mode-only" width="48" height="48" alt="Calculator"><img src="assets/icons/white/calculator.svg#gh-dark-mode-only" width="48" height="48" alt="Calculator"><br>Calculator</td><td align="center" width="12.5%"><img src="assets/icons/black/calendar.svg#gh-light-mode-only" width="48" height="48" alt="Calendar"><img src="assets/icons/white/calendar.svg#gh-dark-mode-only" width="48" height="48" alt="Calendar"><br>Calendar</td><td align="center" width="12.5%"><img src="assets/icons/black/camera.svg#gh-light-mode-only" width="48" height="48" alt="Camera"><img src="assets/icons/white/camera.svg#gh-dark-mode-only" width="48" height="48" alt="Camera"><br>Camera</td><td align="center" width="12.5%"><img src="assets/icons/black/clock.svg#gh-light-mode-only" width="48" height="48" alt="Clock"><img src="assets/icons/white/clock.svg#gh-dark-mode-only" width="48" height="48" alt="Clock"><br>Clock</td><td align="center" width="12.5%"><img src="assets/icons/black/files.svg#gh-light-mode-only" width="48" height="48" alt="Files"><img src="assets/icons/white/files.svg#gh-dark-mode-only" width="48" height="48" alt="Files"><br>Files</td><td align="center" width="12.5%"><img src="assets/icons/black/gallery.svg#gh-light-mode-only" width="48" height="48" alt="Gallery"><img src="assets/icons/white/gallery.svg#gh-dark-mode-only" width="48" height="48" alt="Gallery"><br>Gallery</td><td align="center" width="12.5%"><img src="assets/icons/black/games.svg#gh-light-mode-only" width="48" height="48" alt="Games"><img src="assets/icons/white/games.svg#gh-dark-mode-only" width="48" height="48" alt="Games"><br>Games</td></tr>
-  <tr><td align="center" width="12.5%"><img src="assets/icons/black/home.svg#gh-light-mode-only" width="48" height="48" alt="Home"><img src="assets/icons/white/home.svg#gh-dark-mode-only" width="48" height="48" alt="Home"><br>Home</td><td align="center" width="12.5%"><img src="assets/icons/black/keyboard.svg#gh-light-mode-only" width="48" height="48" alt="Keyboard"><img src="assets/icons/white/keyboard.svg#gh-dark-mode-only" width="48" height="48" alt="Keyboard"><br>Keyboard</td><td align="center" width="12.5%"><img src="assets/icons/black/music.svg#gh-light-mode-only" width="48" height="48" alt="Music"><img src="assets/icons/white/music.svg#gh-dark-mode-only" width="48" height="48" alt="Music"><br>Music</td><td align="center" width="12.5%"><img src="assets/icons/black/notes.svg#gh-light-mode-only" width="48" height="48" alt="Notes"><img src="assets/icons/white/notes.svg#gh-dark-mode-only" width="48" height="48" alt="Notes"><br>Notes</td><td align="center" width="12.5%"><img src="assets/icons/black/paint.svg#gh-light-mode-only" width="48" height="48" alt="Paint"><img src="assets/icons/white/paint.svg#gh-dark-mode-only" width="48" height="48" alt="Paint"><br>Paint</td><td align="center" width="12.5%"><img src="assets/icons/black/recorder.svg#gh-light-mode-only" width="48" height="48" alt="Recorder"><img src="assets/icons/white/recorder.svg#gh-dark-mode-only" width="48" height="48" alt="Recorder"><br>Recorder</td><td align="center" width="12.5%"><img src="assets/icons/black/cinema.svg#gh-light-mode-only" width="48" height="48" alt="Cinema"><img src="assets/icons/white/cinema.svg#gh-dark-mode-only" width="48" height="48" alt="Cinema"><br>Cinema<br><sub>coming soon</sub></td><td align="center" width="12.5%"><img src="assets/icons/black/maps.svg#gh-light-mode-only" width="48" height="48" alt="Maps"><img src="assets/icons/white/maps.svg#gh-dark-mode-only" width="48" height="48" alt="Maps"><br>Maps<br><sub>coming soon</sub></td></tr>
+  <tr>
+    <td align="center" width="12.5%" valign="top"><img src="assets/icons/black/books.svg#gh-light-mode-only" width="48" height="48" alt="Books"><img src="assets/icons/white/books.svg#gh-dark-mode-only" width="48" height="48" alt="Books"><br>Books</td>
+    <td align="center" width="12.5%" valign="top"><img src="assets/icons/black/calculator.svg#gh-light-mode-only" width="48" height="48" alt="Calculator"><img src="assets/icons/white/calculator.svg#gh-dark-mode-only" width="48" height="48" alt="Calculator"><br>Calculator</td>
+    <td align="center" width="12.5%" valign="top"><img src="assets/icons/black/calendar.svg#gh-light-mode-only" width="48" height="48" alt="Calendar"><img src="assets/icons/white/calendar.svg#gh-dark-mode-only" width="48" height="48" alt="Calendar"><br>Calendar</td>
+    <td align="center" width="12.5%" valign="top"><img src="assets/icons/black/camera.svg#gh-light-mode-only" width="48" height="48" alt="Camera"><img src="assets/icons/white/camera.svg#gh-dark-mode-only" width="48" height="48" alt="Camera"><br>Camera</td>
+    <td align="center" width="12.5%" valign="top"><img src="assets/icons/black/clock.svg#gh-light-mode-only" width="48" height="48" alt="Clock"><img src="assets/icons/white/clock.svg#gh-dark-mode-only" width="48" height="48" alt="Clock"><br>Clock</td>
+    <td align="center" width="12.5%" valign="top"><img src="assets/icons/black/files.svg#gh-light-mode-only" width="48" height="48" alt="Files"><img src="assets/icons/white/files.svg#gh-dark-mode-only" width="48" height="48" alt="Files"><br>Files</td>
+    <td align="center" width="12.5%" valign="top"><img src="assets/icons/black/gallery.svg#gh-light-mode-only" width="48" height="48" alt="Gallery"><img src="assets/icons/white/gallery.svg#gh-dark-mode-only" width="48" height="48" alt="Gallery"><br>Gallery</td>
+    <td align="center" width="12.5%" valign="top"><img src="assets/icons/black/games.svg#gh-light-mode-only" width="48" height="48" alt="Games"><img src="assets/icons/white/games.svg#gh-dark-mode-only" width="48" height="48" alt="Games"><br>Games</td>
+  </tr>
+  <tr>
+    <td align="center" width="12.5%" valign="top"><img src="assets/icons/black/home.svg#gh-light-mode-only" width="48" height="48" alt="Home"><img src="assets/icons/white/home.svg#gh-dark-mode-only" width="48" height="48" alt="Home"><br>Home</td>
+    <td align="center" width="12.5%" valign="top"><img src="assets/icons/black/keyboard.svg#gh-light-mode-only" width="48" height="48" alt="Keyboard"><img src="assets/icons/white/keyboard.svg#gh-dark-mode-only" width="48" height="48" alt="Keyboard"><br>Keyboard</td>
+    <td align="center" width="12.5%" valign="top"><img src="assets/icons/black/music.svg#gh-light-mode-only" width="48" height="48" alt="Music"><img src="assets/icons/white/music.svg#gh-dark-mode-only" width="48" height="48" alt="Music"><br>Music</td>
+    <td align="center" width="12.5%" valign="top"><img src="assets/icons/black/notes.svg#gh-light-mode-only" width="48" height="48" alt="Notes"><img src="assets/icons/white/notes.svg#gh-dark-mode-only" width="48" height="48" alt="Notes"><br>Notes</td>
+    <td align="center" width="12.5%" valign="top"><img src="assets/icons/black/paint.svg#gh-light-mode-only" width="48" height="48" alt="Paint"><img src="assets/icons/white/paint.svg#gh-dark-mode-only" width="48" height="48" alt="Paint"><br>Paint</td>
+    <td align="center" width="12.5%" valign="top"><img src="assets/icons/black/recorder.svg#gh-light-mode-only" width="48" height="48" alt="Recorder"><img src="assets/icons/white/recorder.svg#gh-dark-mode-only" width="48" height="48" alt="Recorder"><br>Recorder</td>
+    <td align="center" width="12.5%" valign="top"><img src="assets/icons/black/cinema.svg#gh-light-mode-only" width="48" height="48" alt="Cinema"><img src="assets/icons/white/cinema.svg#gh-dark-mode-only" width="48" height="48" alt="Cinema"><br>Cinema</td>
+    <td align="center" width="12.5%" valign="top"><img src="assets/icons/black/maps.svg#gh-light-mode-only" width="48" height="48" alt="Maps"><img src="assets/icons/white/maps.svg#gh-dark-mode-only" width="48" height="48" alt="Maps"><br>Maps</td>
+  </tr>
 </table>
 
 ## Platforms
@@ -183,27 +201,20 @@ App screenshots will be added when the 1.0 apps are ready. Until then, these are
 
 ## FAQ
 
-Answers will be expanded when the site FAQ is ready. A few basics:
+**Question 1 (to be filled)**  
+Answer (to be filled)
 
-**Are the apps free?**  
-Yes. They are free and open source under the MIT license.
+**Question 2 (to be filled)**  
+Answer (to be filled)
 
-**Do they need the internet?**  
-No. They are meant to run offline, with no ads and no tracking.
+**Question 3 (to be filled)**  
+Answer (to be filled)
 
-**Where do I download them?**  
-From this repository’s Releases page and from itch.io, once 1.0 is published. Links are TBD until then. They will not be on Google Play at launch.
+**Question 4 (to be filled)**  
+Answer (to be filled)
 
-**Windows says “Windows protected your PC.” Is that a virus?**  
-Not by itself. SmartScreen often warns about new or unsigned installers. Compare the SHA-256 with [SHA256SUMS](SHA256SUMS) and check the VirusTotal link, then follow the [install notes](#install) above.
-
-**When are Cinema and Maps coming?**  
-They are on the roadmap and are not part of 1.0. Maps features are not decided yet.
-
-**Which languages are included?**  
-English and Spanish at launch, with more languages coming.
-
-Further questions and longer answers will be added here and on the [website FAQ](https://lrpsec.com/brutalist-apps/).
+**Question 5 (to be filled)**  
+Answer (to be filled)
 
 ## Changelog
 
@@ -220,6 +231,8 @@ Planned after 1.0 (dates TBD):
 - Google Play, later (not part of the first launch)
 
 ## Source
+
+This project does not accept outside contributions (pull requests), but bug reports and suggestions through issues are welcome.
 
 Whether the application source will live in this repository is not decided yet. This first commit is documentation, artwork and placeholders only. It does not include app source, installers, APKs or releases.
 
